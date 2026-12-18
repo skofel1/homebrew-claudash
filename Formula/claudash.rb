@@ -5,21 +5,21 @@
 class Claudash < Formula
   desc "TUI dashboard for Claude Code — k9s-style sessions viewer"
   homepage "https://github.com/skofel1/claudash"
-  version "1.20.1"
+  version "1.21.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/skofel1/homebrew-claudash/releases/download/v1.20.1/claudash_1.20.1_darwin_amd64.tar.gz"
-      sha256 "70558fb11649ed113ef5913ae0da4aaff878cdcd7020ddb6a44d7f73a0cc2f50"
+      url "https://github.com/skofel1/homebrew-claudash/releases/download/v1.21.0/claudash_1.21.0_darwin_amd64.tar.gz"
+      sha256 "b09149112347372a22bd4dde22b22642e7d7feedbfd3deddd72145e72c4010e4"
 
       define_method(:install) do
         bin.install "claudash"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/skofel1/homebrew-claudash/releases/download/v1.20.1/claudash_1.20.1_darwin_arm64.tar.gz"
-      sha256 "7d984debb9ea933787332c7013f678eda27dfc7a01c90448f2c12b80fb12c617"
+      url "https://github.com/skofel1/homebrew-claudash/releases/download/v1.21.0/claudash_1.21.0_darwin_arm64.tar.gz"
+      sha256 "e90e12b2a980ffc2817fce61e5392f683e7656911c0b03d1ec4d29bd13bf648a"
 
       define_method(:install) do
         bin.install "claudash"
@@ -29,15 +29,15 @@ class Claudash < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skofel1/homebrew-claudash/releases/download/v1.20.1/claudash_1.20.1_linux_amd64.tar.gz"
-      sha256 "f86d70250012a8f177630d93020f4b67ea920f4c758d14d773ef9d4be1d3ca56"
+      url "https://github.com/skofel1/homebrew-claudash/releases/download/v1.21.0/claudash_1.21.0_linux_amd64.tar.gz"
+      sha256 "bb3de30b906759c66403ba0f0932ba7ca8196366b548660ff745d83e94d453ba"
       define_method(:install) do
         bin.install "claudash"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skofel1/homebrew-claudash/releases/download/v1.20.1/claudash_1.20.1_linux_arm64.tar.gz"
-      sha256 "5e8046e94df42991f127d258000587e4a294293fc0e6481a4b556e3ec14eecfd"
+      url "https://github.com/skofel1/homebrew-claudash/releases/download/v1.21.0/claudash_1.21.0_linux_arm64.tar.gz"
+      sha256 "812b2df59af9371f915ece0819ee7acc392bd811e13d24c1011f4585cf23f9fb"
       define_method(:install) do
         bin.install "claudash"
       end
